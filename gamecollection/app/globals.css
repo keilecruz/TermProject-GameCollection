@@ -1,0 +1,267 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.navbar {
+  background-color: #222;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #a77bff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Welcome section */
+.hero {
+  background-color: #30204d;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.eyebrow {
+  color: #c4a5ff;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #c4a5ff;
+}
+
+.hero-description {
+  margin-bottom: 25px;
+}
+
+/* Search */
+.search-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-form input {
+  padding: 12px;
+  width: 280px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 12px 18px;
+  background-color: #7950c7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #6039a8;
+}
+
+/* Game results */
+.results-section {
+  padding: 40px 8%;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.section-heading h2 {
+  font-size: 26px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 30px;
+}
+
+.empty-state p {
+  margin-top: 10px;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.game-card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  padding-bottom: 15px;
+}
+
+.game-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.image-placeholder {
+  background-color: #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-info {
+  padding: 15px;
+}
+
+.game-info h3 {
+  margin-bottom: 10px;
+}
+
+.game-info p {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.game-info button {
+  margin-top: 10px;
+}
+
+.message,
+.error-message {
+  margin: 20px 0;
+}
+
+.error-message {
+  color: red;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .search-form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-form input {
+    width: 100%;
+  }
+}
+
+.game-info select {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.auth-section {
+  padding: 45px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.auth-form {
+  width: 100%;
+  max-width: 420px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-form label {
+  display: block;
+  margin: 12px 0 6px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.auth-form button {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.auth-form p {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.auth-form a {
+  color: #7950c7;
+}
+
+.nav-links span {
+  color: white;
+}
+
+.nav-links button {
+  padding: 8px 14px;
+}
