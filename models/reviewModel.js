@@ -25,3 +25,28 @@ export async function getGameReviews(gameId) {
 
     return result.rows;
 }
+
+// Update a review
+export async function updateReview(reviewId, userId, rating, reviewText) {
+    const result = await pool.query(
+        `UPDATE reviews
+         SET rating = $1, review_text = $2
+         WHERE id = $3 AND user_id = $4
+         RETURNING *`,
+        [rating, reviewText, reviewId, userId]
+    );
+
+    return result.rows[0];
+}
+
+// Delete a review
+export async function deleteReview(reviewId, userId) {
+    const result = await pool.query(
+        `DELETE FROM reviews
+         WHERE id = $1 AND user_id = $2
+         RETURNING *`,
+        [reviewId, userId]
+    );
+
+    return result.rows[0];
+}
