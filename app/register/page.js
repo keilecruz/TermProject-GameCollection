@@ -58,7 +58,7 @@ export default function RegisterPage() {
     return (
         <main>
             <nav className="navbar">
-                <a href="/" className="logo">GameCollection</a>
+                <a href="/" className="logo">GAMECOLLECTION</a>
 
                 <div className="nav-links">
                     <a href="/">Home</a>
