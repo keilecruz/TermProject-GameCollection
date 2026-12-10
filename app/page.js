@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 
 export default function Home() {
   const [search, setSearch] = useState("");
@@ -253,12 +254,12 @@ export default function Home() {
                 <p>Rating: {game.rating || "Not rated"}</p>
 
                 {/* View Details Button */}
-                <a
+                <Link
                   href={`/games/${game.id}`}
                   className="details-button"
                 >
                   View Details
-                </a>
+                </Link>
 
                 <button
                   onClick={() => handleAddToCollection(game)}
