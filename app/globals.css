@@ -604,12 +604,3 @@ footer {
   }
 }
 
-.navbar .logo {
-  color: #6c4ab6;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.navbar .logo:hover {
-  color: #553895;
-}
