@@ -1,3 +1,8 @@
+// This is the login page for the GameCollection application. 
+// It allows users to log in to their existing accounts by providing their email and password. 
+// The form includes validation to ensure that the fields are filled out correctly and handles errors that may occur during the login process. 
+// Upon successful login, users are redirected to the home page.
+
 "use client";
 
 import { useState } from "react";

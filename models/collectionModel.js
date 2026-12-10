@@ -1,3 +1,5 @@
+// This is the collectionModel.js file for the GameCollection application.
+
 import { pool } from "@/lib/db";
 
 // Add a game to a user's collection

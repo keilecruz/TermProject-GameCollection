@@ -1,3 +1,5 @@
+// This is the gameController.js file for the GameCollection application.
+
 import {
     findGameByRawgId,
     createGame,

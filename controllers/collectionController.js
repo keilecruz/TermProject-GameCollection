@@ -1,3 +1,5 @@
+// This is the collectionController.js file for the GameCollection application.
+
 import {
     addToCollection,
     getUserCollection,

@@ -1,3 +1,5 @@
+// This is the userModel.js file for the GameCollection application.
+
 import { pool } from "@/lib/db";
 
 export async function createUser(username, email, password) {

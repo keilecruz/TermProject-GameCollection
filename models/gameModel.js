@@ -1,3 +1,5 @@
+// This is the gameModel.js file for the GameCollection application.
+
 import { pool } from "@/lib/db";
 
 // Find a game using its RAWG ID

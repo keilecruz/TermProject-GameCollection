@@ -1,3 +1,6 @@
+// This is the GameDetailsClient component for the GameCollection application.
+// It fetches and displays detailed information about a specific game based on the provided game ID.
+
 "use client";
 
 import { useEffect, useState } from "react";

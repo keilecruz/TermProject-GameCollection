@@ -1,3 +1,5 @@
+// This is the sessionModel.js file for the GameCollection application.
+
 import { pool } from "@/lib/db";
 
 // Create a login session

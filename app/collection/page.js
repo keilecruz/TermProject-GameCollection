@@ -1,3 +1,7 @@
+// This is the CollectionPage component for the GameCollection application.
+// It allows users to view and manage their personal game collection, including adding, removing, and updating the status of games.
+// Users can also view and write reviews for games in their collection.
+
 "use client";
 
 import { useEffect, useState } from "react";

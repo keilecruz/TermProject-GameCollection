@@ -1,3 +1,7 @@
+// This is the main page of the GameCollection application.
+// It allows users to search for games using the RAWG API, view game details, and add games to their personal collection.
+// The page also includes user authentication features, allowing users to log in, register, and manage their collection.
+
 "use client";
 
 import { useState, useEffect } from "react";

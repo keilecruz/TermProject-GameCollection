@@ -1,3 +1,8 @@
+// This is the registration page for the GameCollection application. 
+// It allows users to create a new account by providing a username, email, and password. 
+// The form includes validation to ensure that the passwords match and handles errors that may occur during the registration process. 
+// Upon successful registration, users are redirected to the login page.
+
 "use client";
 
 import { useState } from "react";

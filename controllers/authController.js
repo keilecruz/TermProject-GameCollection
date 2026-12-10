@@ -1,3 +1,5 @@
+// This is the authController.js file for the GameCollection application.
+
 import {
     createUser,
     findUserByEmail,

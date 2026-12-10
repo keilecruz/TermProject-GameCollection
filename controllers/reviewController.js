@@ -1,3 +1,5 @@
+// This is the reviewController.js file for the GameCollection application.
+
 import {
     createReview,
     getGameReviews,
